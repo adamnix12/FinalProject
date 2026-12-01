@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: antiquewhite;
+    color: #313131;
+    text-align: center;
+}
+
+header {
+    background-color: #ca3838;
+    color: white;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+main {
+    padding: 25px;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+.pokemon-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.pokemon-card {
+    background-color: white;
+    width: 220px;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #313131;
+}
+
+.pokemon-card:hover {
+    transform: scale(1.05);
+    border-color: #ca3838;
+}
+
+.pokemon-card img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+}
+
+.pokemon-card h3 {
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #ca3838;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 15px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #992222;
+}
+
+button:disabled {
+    background-color: #888888;
+    cursor: not-allowed;
+}
+
+.battle-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin: 30px auto;
+}
+
+.pokemon-battle-card {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.pokemon-battle-card img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+}
+
+.health-bar {
+    background-color: lightgray;
+    width: 100%;
+    height: 18px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.health-fill {
+    background-color: #36a852;
+    width: 100%;
+    height: 100%;
+    transition: width 0.3s;
+}
+
+.move-buttons {
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.battle-log {
+    background-color: white;
+    max-width: 650px;
+    min-height: 100px;
+    padding: 15px;
+    margin: 25px auto;
+    border-radius: 10px;
+    border: 1px solid white;
+}
+
+.battle-log p {
+    margin: 8px;
+}
+
+#battleResult {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 25px;
+    color: #ca3838;
+}
+
+#playAgain {
+    font-size: 18px;
+    padding: 15px 30px;
+}

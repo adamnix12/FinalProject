@@ -1,0 +1,85 @@
+[
+  {
+    "id": 1,
+    "name": "Charizard",
+    "type": "fire",
+    "hp": 120,
+    "sprite": "images/Charizard Sprite.png",
+    "moves": [
+      {
+        "name": "Tackle",
+        "type": "normal",
+        "power": 15,
+        "accuracy": 95
+      },
+      {
+        "name": "Flamethrower",
+        "type": "fire",
+        "power": 30,
+        "accuracy": 85
+      },
+      {
+        "name": "Fire Blast",
+        "type": "fire",
+        "power": 40,
+        "accuracy": 70
+      }
+    ]
+  },
+
+  {
+    "id": 2,
+    "name": "Blastoise",
+    "type": "water",
+    "hp": 130,
+    "sprite": "images/Blastoise Sprite.png",
+    "moves": [
+      {
+        "name": "Tackle",
+        "type": "normal",
+        "power": 15,
+        "accuracy": 95
+      },
+      {
+        "name": "Water Gun",
+        "type": "water",
+        "power": 30,
+        "accuracy": 90
+      },
+      {
+        "name": "Hydro Pump",
+        "type": "water",
+        "power": 40,
+        "accuracy": 70
+      }
+    ]
+  },
+
+  {
+    "id": 3,
+    "name": "Venusaur",
+    "type": "grass",
+    "hp": 125,
+    "sprite": "images/Venusaur Sprite.png",
+    "moves": [
+      {
+        "name": "Tackle",
+        "type": "normal",
+        "power": 15,
+        "accuracy": 95
+      },
+      {
+        "name": "Razor Leaf",
+        "type": "grass",
+        "power": 30,
+        "accuracy": 90
+      },
+      {
+        "name": "Solar Beam",
+        "type": "grass",
+        "power": 40,
+        "accuracy": 70
+      }
+    ]
+  }
+]
